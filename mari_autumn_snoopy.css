@@ -1,0 +1,115 @@
+/*
+  MARI'S AUTUMN SNOOPY DEN
+  Lioden custom stylesheet - starter theme
+  Palette: warm cream, pumpkin, rust, cocoa
+*/
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Patrick+Hand&display=swap');
+
+:root {
+  --autumn-cream: #f2e6d1;
+  --autumn-paper: #ead8bb;
+  --autumn-peach: #dfbd91;
+  --autumn-orange: #c97842;
+  --autumn-rust: #a94738;
+  --autumn-brown: #76513c;
+  --autumn-dark: #55402f;
+  --autumn-line: #c98b57;
+}
+
+/* Overall page */
+body {
+  background-color: var(--autumn-cream) !important;
+  color: var(--autumn-brown) !important;
+  font-family: 'Nunito', sans-serif !important;
+  background-image:
+    radial-gradient(circle at 12% 18%, rgba(201,139,87,.12) 0 2px, transparent 3px),
+    radial-gradient(circle at 82% 72%, rgba(169,71,56,.09) 0 2px, transparent 3px) !important;
+  background-attachment: fixed !important;
+}
+
+a, a:visited {
+  color: var(--autumn-rust) !important;
+}
+a:hover {
+  color: var(--autumn-orange) !important;
+  text-decoration: underline !important;
+}
+
+/* Main navigation and account bar */
+.topbar, #header, .navbar, #navbar {
+  background: var(--autumn-rust) !important;
+  color: var(--autumn-cream) !important;
+  border-color: var(--autumn-brown) !important;
+}
+.topbar a, .navbar a, #navbar a {
+  color: var(--autumn-cream) !important;
+}
+.topbar a:hover, .navbar a:hover, #navbar a:hover {
+  color: #ffe0a8 !important;
+}
+
+/* Main content panels */
+.panel, .card, .well, .container .panel,
+#main, #main-content, .col-md-9, .col-md-3 {
+  border-color: var(--autumn-line) !important;
+}
+.panel, .well {
+  background-color: rgba(242,230,209,.96) !important;
+  color: var(--autumn-brown) !important;
+}
+.panel-heading, .panel-title, .h3 {
+  background: var(--autumn-paper) !important;
+  color: var(--autumn-rust) !important;
+  border-color: var(--autumn-line) !important;
+  font-family: 'Patrick Hand', cursive !important;
+}
+
+/* Tables, forms and separators */
+table, .table {
+  color: var(--autumn-brown) !important;
+}
+td, th {
+  border-color: rgba(169,71,56,.22) !important;
+}
+input, select, textarea, .form-control {
+  background: #fff8ec !important;
+  color: var(--autumn-dark) !important;
+  border: 1px solid var(--autumn-line) !important;
+  border-radius: 6px !important;
+}
+hr {
+  border-color: var(--autumn-line) !important;
+}
+
+/* Buttons */
+.btn, button, input[type="submit"] {
+  background: var(--autumn-rust) !important;
+  color: var(--autumn-cream) !important;
+  border: 1px solid var(--autumn-brown) !important;
+  border-radius: 7px !important;
+}
+.btn:hover, button:hover, input[type="submit"]:hover {
+  background: var(--autumn-orange) !important;
+  color: white !important;
+}
+
+/* Territory description content */
+#player .panel, .territory, .profile {
+  color: var(--autumn-brown) !important;
+}
+
+/* Keep lion images and game icons behaving normally */
+img {
+  max-width: 100%;
+}
+
+/* Small-screen adjustments */
+@media screen and (max-width: 600px) {
+  body {
+    background-attachment: scroll !important;
+  }
+  .panel, .well {
+    border-radius: 6px !important;
+  }
+}
