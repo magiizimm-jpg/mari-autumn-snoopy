@@ -1,115 +1,17 @@
-/* CAVE 2 — Japanese kawaii / nature colours */
+/* CAVE 2 — JAPANESE KAWAII / NATURE COLOURS */
 @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Quicksand:wght@400;500;600;700&display=swap');
-
-:root {
-  --moss: #71866a;
-  --sage: #b9c9ad;
-  --matcha: #dce5d1;
-  --cream: #fffaf0;
-  --blush: #e9c7c3;
-  --ink: #53634d;
-}
-
-body {
-  background-color: #e8eddf !important;
-  background-image:
-    radial-gradient(circle at 15% 15%, rgba(255,255,255,.85) 0 2px, transparent 3px),
-    radial-gradient(circle at 82% 32%, rgba(233,199,195,.38) 0 3px, transparent 4px),
-    linear-gradient(135deg, #edf0e4, #dce6d5 55%, #f5e9df) !important;
-  color: var(--ink) !important;
-  font-family: 'Nunito', sans-serif !important;
-}
-
-.cave-description, #cave-description, .cave-desc,
-#main .cave-description, .cave-page .cave-description {
-  max-width: 780px;
-  margin: 20px auto;
-  padding: 22px;
-  color: var(--ink) !important;
-  text-align: center;
-  background: rgba(255,250,240,.96);
-  border: 2px solid #c6d3bb;
-  border-radius: 24px;
-  box-shadow: 0 8px 24px rgba(83,99,77,.13);
-}
-
-.kawaii-cave {
-  max-width: 780px;
-  margin: 12px auto;
-  padding: 20px;
-  color: var(--ink);
-  text-align: center;
-  font-family: 'Nunito', sans-serif;
-  background:
-    radial-gradient(circle at 8% 8%, rgba(233,199,195,.23) 0 3px, transparent 4px),
-    radial-gradient(circle at 92% 18%, rgba(185,201,173,.35) 0 4px, transparent 5px),
-    #fffaf0;
-  border: 2px solid #c6d3bb;
-  border-radius: 22px;
-  box-shadow: 0 8px 22px rgba(83,99,77,.12);
-}
-
-.kawaii-cave .cave-art {
-  display: block;
-  width: 100%;
-  max-width: 740px;
-  height: auto;
-  margin: 0 auto;
-  padding: 7px;
-  background: #fffdf8;
-  border: 2px solid #d6dfcd;
-  border-radius: 18px;
-  box-shadow: 0 5px 15px rgba(83,99,77,.13);
-}
-
-.kawaii-cave h2 {
-  margin: 18px 0 8px;
-  color: #71866a !important;
-  font-family: 'Quicksand', sans-serif;
-  font-size: 23px;
-  font-weight: 700;
-  letter-spacing: 1px;
-}
-
-.kawaii-cave p {
-  color: #596c53 !important;
-  line-height: 1.8;
-}
-
-.kawaii-cave .nature-label {
-  display: inline-block;
-  margin: 8px 0 2px;
-  padding: 6px 15px;
-  color: #53634d;
-  background: #e5ecdc;
-  border: 1px solid #c6d3bb;
-  border-radius: 999px;
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 1.5px;
-  text-transform: uppercase;
-}
-
-.kawaii-cave .tiny-note {
-  display: inline-block;
-  margin-top: 7px;
-  padding: 8px 14px;
-  color: #78645e;
-  background: #f7e8e4;
-  border-radius: 12px;
-  font-size: 12px;
-}
-
-.cave-description img, #cave-description img, .cave-desc img {
-  max-width: 100%;
-  height: auto;
-  border-radius: 16px;
-}
-
-@media (max-width: 600px) {
-  .kawaii-cave, .cave-description, #cave-description, .cave-desc {
-    padding: 12px;
-    border-radius: 15px;
-  }
-  .kawaii-cave h2 { font-size: 19px; }
-}
+:root{--moss:#71866a;--sage:#b9c9ad;--matcha:#dce5d1;--cream:#fffaf0;--blush:#e9c7c3;--ink:#53634d;}
+*{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='36' viewBox='0 0 36 36'%3E%3Ctext y='27' font-size='27'%3E🍂%3C/text%3E%3C/svg%3E") 5 3,auto;}
+body{background-color:#e8eddf!important;background-image:radial-gradient(circle at 15% 15%,rgba(255,255,255,.9) 0 2px,transparent 3px),radial-gradient(circle at 82% 32%,rgba(233,199,195,.42) 0 3px,transparent 4px),radial-gradient(ellipse at 50% 0%,#f8f3e9 0,transparent 55%),linear-gradient(135deg,#edf0e4,#dce6d5 55%,#f5e9df)!important;color:var(--ink)!important;font-family:'Nunito',sans-serif!important;}
+a,a:visited{color:#71866a!important;text-decoration:none!important;}a:hover{color:#bd827c!important;}
+.cave-description,#cave-description,.cave-desc,#main .cave-description,.cave-page .cave-description{max-width:800px;margin:20px auto;padding:24px;color:var(--ink)!important;text-align:center;background:rgba(255,250,240,.97);border:2px solid #c6d3bb;border-radius:25px;box-shadow:0 9px 26px rgba(83,99,77,.14);}
+.kawaii-cave{position:relative;max-width:780px;margin:12px auto;padding:23px;color:var(--ink);text-align:center;font-family:'Nunito',sans-serif;background:radial-gradient(circle at 8% 8%,rgba(233,199,195,.25) 0 3px,transparent 4px),radial-gradient(circle at 92% 18%,rgba(185,201,173,.4) 0 4px,transparent 5px),linear-gradient(145deg,#fffdf7,#f3f5e9);border:2px solid #c6d3bb;border-radius:23px;box-shadow:inset 0 0 0 5px rgba(198,211,187,.15),0 8px 24px rgba(83,99,77,.13);}
+.kawaii-cave:before,.kawaii-cave:after{content:"✿　❀　✿";display:block;color:#b38b82;font-size:17px;letter-spacing:7px;padding:4px;}
+.kawaii-cave .nature-label{display:inline-block;margin:7px 0 13px;padding:7px 18px;color:#53634d;background:#e5ecdc;border:1px solid #c6d3bb;border-radius:999px;font-size:10px;font-weight:800;letter-spacing:1.7px;text-transform:uppercase;}
+.kawaii-cave .cave-art{display:block;width:100%;max-width:740px;height:auto;margin:0 auto;padding:8px;background:#fffdf8;border:2px solid #d6dfcd;border-radius:18px;box-shadow:0 5px 16px rgba(83,99,77,.15);}
+.kawaii-cave h2{margin:19px 0 8px;color:#71866a!important;font-family:'Quicksand',sans-serif;font-size:24px;font-weight:700;letter-spacing:1px;}
+.kawaii-cave p{color:#596c53!important;line-height:1.85;}
+.kawaii-cave .tiny-note{display:inline-block;margin-top:12px;padding:9px 16px;color:#78645e;background:#f7e8e4;border:1px dashed #e2c2b9;border-radius:14px;font-size:12px;}
+.kawaii-cave .garden-foot{margin-top:16px;padding-top:12px;border-top:1px dashed #c6d3bb;color:#8a9b7e;font-size:12px;letter-spacing:1.5px;}
+.cave-description img,#cave-description img,.cave-desc img{max-width:100%;height:auto;border-radius:16px;}
+@media(max-width:600px){.kawaii-cave,.cave-description,#cave-description,.cave-desc{padding:13px;border-radius:16px;}.kawaii-cave h2{font-size:19px;}}
