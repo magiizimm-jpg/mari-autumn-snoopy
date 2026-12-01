@@ -178,3 +178,134 @@ img { max-width:100%; }
   .snoopy-section { padding:15px; }
   .snoopy-hero:after { right:9px;bottom:9px;font-size:10px; }
 }
+
+/* ==========================================================
+   THE ACTUAL DEN PAGE — caves, pride shortcuts, king & mounds
+   The description is just the little welcome note; these rules
+   dress the live Lioden sections underneath it.
+   ========================================================== */
+
+/* Lioden wordmark / home link in the site's own navigation */
+img[src$="logo-full-2.png"] {
+  content:url("https://i.postimg.cc/W3xtfTjr/𝖲𝖾𝗉𝖺𝗋𝖺𝖽𝗈𝗋-𝟤-𝟤.png") !important;
+  object-fit:contain;
+  max-width:145px;
+  max-height:48px;
+}
+
+/* Pride shortcuts: Unsorted, Nesting and Pride Overview */
+img[src$="unsortedlionsbanner.png"],
+img[src$="nestingbanner.png"],
+img[src$="overviewbanner.png"] {
+  border:1px solid #d7ad83 !important;
+  border-radius:11px !important;
+  box-shadow:0 4px 11px rgba(91,57,35,.14) !important;
+  transition:transform .2s ease, box-shadow .2s ease;
+}
+img[src$="unsortedlionsbanner.png"]:hover,
+img[src$="nestingbanner.png"]:hover,
+img[src$="overviewbanner.png"]:hover {
+  transform:translateY(-3px) rotate(-.5deg);
+  box-shadow:0 7px 14px rgba(91,57,35,.19) !important;
+}
+
+/* Cave tiles and their images */
+.cave-grid {
+  position:relative;
+  overflow:hidden;
+  background:linear-gradient(145deg,#fff9ef,#efddc5) !important;
+  border:1px solid #d1a77e !important;
+  border-radius:13px 5px 13px 5px !important;
+  box-shadow:0 4px 12px rgba(91,57,35,.12) !important;
+  padding:6px !important;
+  transition:transform .2s ease, box-shadow .2s ease;
+}
+.cave-grid:hover {
+  transform:translateY(-3px);
+  box-shadow:0 8px 17px rgba(91,57,35,.18) !important;
+}
+.cave-grid img {
+  border-radius:8px !important;
+  border:1px solid rgba(169,78,61,.2) !important;
+}
+
+/* Beetle mound tiles */
+.mound-grid {
+  background:linear-gradient(145deg,#fff9ef,#ead7bd) !important;
+  border:1px solid #cda47b !important;
+  border-radius:12px 4px 12px 4px !important;
+  box-shadow:0 4px 10px rgba(91,57,35,.12) !important;
+  padding:5px !important;
+  transition:transform .2s ease, box-shadow .2s ease;
+}
+.mound-grid:hover {
+  transform:translateY(-3px) rotate(.4deg);
+  box-shadow:0 7px 15px rgba(91,57,35,.18) !important;
+}
+.mound-grid img { border-radius:8px !important; }
+
+/* King portrait: little framed portrait treatment */
+#lion_image {
+  background:linear-gradient(135deg,#fff9ef,#ead7bd) !important;
+  border:2px solid #c99b70 !important;
+  border-radius:15px !important;
+  padding:7px !important;
+  box-shadow:0 6px 17px rgba(91,57,35,.18) !important;
+}
+#lion_image img {
+  border-radius:9px !important;
+}
+
+/* Den information, pride tables, recent allies and other live panels */
+.table, table, .inner-table {
+  border-color:rgba(169,78,61,.22) !important;
+  border-radius:10px !important;
+}
+.table td, .table th, table td, table th,
+.inner-table td, .inner-table th {
+  padding:7px !important;
+}
+.top, .bottom {
+  background:linear-gradient(90deg,#f0dfc5,#fff7eb) !important;
+  color:#99513e !important;
+  border-color:#d7ad83 !important;
+  font-family:'Patrick Hand',cursive !important;
+}
+.left, .right, .right_odd, .right_cub {
+  background-color:rgba(255,249,239,.86) !important;
+  border-color:rgba(169,78,61,.16) !important;
+}
+.table a, table a { font-weight:700; }
+
+/* Small scrapbook details for the custom description */
+.snoopy-about {
+  background:
+    radial-gradient(circle at 95% 12%,rgba(206,128,80,.12),transparent 25%),
+    linear-gradient(135deg,#fffaf1,#f3e3ce) !important;
+}
+.snoopy-about h3 { text-align:center; }
+.snoopy-little-doodle {
+  margin-top:15px;
+  text-align:center;
+  color:#b66c4b;
+  font:19px 'Patrick Hand',cursive;
+  letter-spacing:1px;
+}
+.snoopy-signoff {
+  padding:18px 10px 8px;
+  text-align:center;
+  color:#966448;
+}
+.snoopy-signoff span {
+  color:#a65340;
+  font:24px 'Patrick Hand',cursive;
+}
+.snoopy-signoff p {
+  margin:5px 0 0;
+  font-size:13px;
+}
+
+@media(max-width:600px) {
+  img[src$="logo-full-2.png"] { max-width:112px; max-height:38px; }
+  .cave-grid, .mound-grid { margin-bottom:8px !important; }
+}
