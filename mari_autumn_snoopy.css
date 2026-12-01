@@ -9,7 +9,7 @@
   --autumn-peach:#e8c39b; --autumn-orange:#ce8050; --autumn-rust:#a94e3d;
   --autumn-brown:#79543e; --autumn-dark:#4f392d; --autumn-muted:#a9876d;
   --autumn-line:#d7ad83; --autumn-shadow:rgba(91,57,35,.15);
-  --autumn-leaf-cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='36' viewBox='0 0 36 36'%3E%3Ctext y='27' font-size='27'%3E🍂%3C/text%3E%3C/svg%3E") 5 3, auto;
+  --autumn-leaf-cursor:url("https://i.postimg.cc/90yvT5ph/baixados-%287%29.png") 12 12, auto;
 }
 
 * { cursor: var(--autumn-leaf-cursor); }
@@ -453,4 +453,66 @@ div.container.footer.center.white.visible-lg.visible-md.visible-sm a {
   .snoopy-photo { width:calc(50% - 12px); min-width:110px; }
   h1 { font-size:34px!important; }
   .container.main { border-radius:10px!important; }
+}
+
+
+/* ==========================================================
+   LITTLE STICKERS — scattered scrapbook layout
+   ========================================================== */
+.snoopy-sticker {
+  display:block;
+  width:clamp(78px, 13vw, 142px);
+  height:auto;
+  padding:6px;
+  background:rgba(255,250,241,.96);
+  border:1px solid #d7ad83;
+  box-shadow:0 5px 13px rgba(79,57,45,.16);
+  object-fit:contain;
+  transition:transform .22s ease,filter .22s ease;
+}
+.snoopy-sticker:hover {
+  transform:rotate(0deg) translateY(-4px) scale(1.05)!important;
+  filter:saturate(1.08);
+}
+.snoopy-sticker--float-left {
+  float:left; margin:4px 18px 12px 3px; transform:rotate(-5deg);
+}
+.snoopy-sticker--float-right {
+  float:right; margin:2px 4px 12px 18px; transform:rotate(5deg);
+}
+.snoopy-sticker--center {
+  width:clamp(100px, 16vw, 165px);
+  margin:15px auto 19px; transform:rotate(-2deg);
+}
+.snoopy-sticker--tiny {
+  display:inline-block; vertical-align:middle;
+  width:clamp(62px, 9vw, 94px); margin:0 10px;
+  transform:rotate(7deg);
+}
+.snoopy-sticker--miffy {
+  width:clamp(74px, 11vw, 112px);
+  margin:-8px 12px 10px 18px;
+  float:right; transform:rotate(6deg);
+}
+.snoopy-image-caption {
+  margin:-9px auto 19px;
+  color:#99513e; text-align:center;
+  font:20px 'Patrick Hand',cursive;
+}
+.snoopy-clear { clear:both; }
+.snoopy-signoff {
+  position:relative; margin-top:17px;
+  padding:19px 12px 10px;
+}
+.snoopy-signoff:before {
+  content:"✿   ♡   ✿";
+  display:block; margin-bottom:5px;
+  color:#c17c55; font:18px 'Patrick Hand',cursive;
+  letter-spacing:5px;
+}
+@media(max-width:600px) {
+  .snoopy-sticker--float-left { width:82px; margin-right:12px; }
+  .snoopy-sticker--float-right { width:82px; margin-left:12px; }
+  .snoopy-sticker--miffy { width:72px; }
+  .snoopy-sticker--center { width:112px; }
 }
