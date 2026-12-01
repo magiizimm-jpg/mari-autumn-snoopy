@@ -9,7 +9,7 @@
   --autumn-peach:#e8c39b; --autumn-orange:#ce8050; --autumn-rust:#a94e3d;
   --autumn-brown:#79543e; --autumn-dark:#4f392d; --autumn-muted:#a9876d;
   --autumn-line:#d7ad83; --autumn-shadow:rgba(91,57,35,.15);
-  --autumn-leaf-cursor:url("https://i.postimg.cc/90yvT5ph/baixados-%287%29.png") 12 12, auto;
+  --autumn-leaf-cursor:url("data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%2732%27 height=%2732%27 viewBox=%270 0 32 32%27%3E%3Cpath d=%27M16 2 19 8 26 5 24 12 30 16 23 19 25 27 18 24 14 31 12 23 5 25 8 18 2 14 10 11 8 4 15 8Z%27 fill=%27%23c87543%27 stroke=%27%23794b32%27 stroke-width=%271.4%27 stroke-linejoin=%27round%27/%3E%3Cpath d=%27M16 8 14 25M16 17 10 13M15 20 21 14%27 fill=%27none%27 stroke=%27%23f6dfb9%27 stroke-width=%271.2%27 stroke-linecap=%27round%27/%3E%3C/svg%3E") 4 4, auto;
 }
 
 * { cursor: var(--autumn-leaf-cursor); }
