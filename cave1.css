@@ -1,104 +1,16 @@
-/* CAVE 1 — Galaxy / astronaut Snoopy */
+/* CAVE 1 — GALAXY / ASTRONAUT SNOOPY */
 @import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Quicksand:wght@400;500;600;700&display=swap');
-
-:root {
-  --space-ink: #171b3d;
-  --space-blue: #293765;
-  --space-lilac: #aaa4df;
-  --space-pink: #e6c6e7;
-  --space-cloud: #f7f3ff;
-}
-
-body {
-  background-color: var(--space-ink) !important;
-  background-image:
-    radial-gradient(circle at 12% 18%, rgba(230,198,231,.22) 0 2px, transparent 3px),
-    radial-gradient(circle at 78% 30%, rgba(247,243,255,.3) 0 1.5px, transparent 2.5px),
-    radial-gradient(circle at 42% 76%, rgba(170,164,223,.24) 0 2px, transparent 3px),
-    linear-gradient(145deg, #121630, #252c59 58%, #35315f) !important;
-  color: var(--space-cloud) !important;
-  font-family: 'Nunito', sans-serif !important;
-}
-
-.cave-description, #cave-description, .cave-desc,
-#main .cave-description, .cave-page .cave-description {
-  max-width: 780px;
-  margin: 20px auto;
-  padding: 22px;
-  color: var(--space-cloud) !important;
-  text-align: center;
-  background: linear-gradient(145deg, rgba(38,48,91,.97), rgba(28,31,68,.97));
-  border: 1px solid rgba(202,194,255,.7);
-  border-radius: 22px;
-  box-shadow: 0 0 0 5px rgba(170,164,223,.10), 0 12px 32px rgba(5,8,28,.45);
-}
-
-.galaxy-cave {
-  max-width: 780px;
-  margin: 12px auto;
-  padding: 20px;
-  color: var(--space-cloud);
-  text-align: center;
-  font-family: 'Nunito', sans-serif;
-  background:
-    radial-gradient(circle at 8% 12%, rgba(230,198,231,.18) 0 2px, transparent 3px),
-    radial-gradient(circle at 91% 22%, rgba(247,243,255,.2) 0 2px, transparent 3px),
-    linear-gradient(145deg, #222b55, #171b3d 75%);
-  border: 1px solid #aaa4df;
-  border-radius: 20px;
-  box-shadow: 0 10px 28px rgba(7,9,30,.3);
-}
-
-.galaxy-cave .cave-art {
-  display: block;
-  width: 100%;
-  max-width: 740px;
-  height: auto;
-  margin: 0 auto;
-  padding: 7px;
-  background: #f7f3ff;
-  border: 1px solid #c9c1ef;
-  border-radius: 15px;
-  box-shadow: 0 0 22px rgba(170,164,223,.35);
-}
-
-.galaxy-cave h2 {
-  margin: 18px 0 8px;
-  color: #e6c6e7 !important;
-  font-family: 'Quicksand', sans-serif;
-  font-size: 23px;
-  font-weight: 700;
-  letter-spacing: 2px;
-}
-
-.galaxy-cave p {
-  color: #f0eafa !important;
-  line-height: 1.8;
-}
-
-.galaxy-cave .space-label {
-  display: inline-block;
-  margin: 8px 0 2px;
-  padding: 6px 15px;
-  color: #171b3d;
-  background: #dcd5fa;
-  border-radius: 999px;
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 2px;
-  text-transform: uppercase;
-}
-
-.cave-description img, #cave-description img, .cave-desc img {
-  max-width: 100%;
-  height: auto;
-  border-radius: 14px;
-}
-
-@media (max-width: 600px) {
-  .galaxy-cave, .cave-description, #cave-description, .cave-desc {
-    padding: 12px;
-    border-radius: 14px;
-  }
-  .galaxy-cave h2 { font-size: 19px; }
-}
+:root{--space-ink:#171b3d;--space-blue:#293765;--space-lilac:#aaa4df;--space-pink:#e6c6e7;--space-cloud:#f7f3ff;}
+*{cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='36' viewBox='0 0 36 36'%3E%3Ctext y='27' font-size='27'%3E🍂%3C/text%3E%3C/svg%3E") 5 3,auto;}
+body{background-color:var(--space-ink)!important;background-image:radial-gradient(circle at 12% 18%,rgba(230,198,231,.34) 0 2px,transparent 3px),radial-gradient(circle at 78% 30%,rgba(247,243,255,.4) 0 1.5px,transparent 2.5px),radial-gradient(circle at 42% 76%,rgba(170,164,223,.3) 0 2px,transparent 3px),radial-gradient(ellipse at 50% 0%,#394576 0,transparent 55%),linear-gradient(145deg,#121630,#252c59 58%,#35315f)!important;color:var(--space-cloud)!important;font-family:'Nunito',sans-serif!important;}
+a,a:visited{color:#e6c6e7!important;text-decoration:none!important;}a:hover{color:#fff!important;text-shadow:0 0 8px #aaa4df!important;}
+.cave-description,#cave-description,.cave-desc,#main .cave-description,.cave-page .cave-description{max-width:800px;margin:20px auto;padding:24px;color:var(--space-cloud)!important;text-align:center;background:linear-gradient(145deg,rgba(38,48,91,.98),rgba(20,24,57,.98));border:1px solid #aaa4df;border-radius:24px;box-shadow:0 0 0 5px rgba(170,164,223,.12),0 14px 34px rgba(5,8,28,.48);}
+.galaxy-cave{position:relative;max-width:780px;margin:12px auto;padding:23px;color:var(--space-cloud);text-align:center;font-family:'Nunito',sans-serif;background:radial-gradient(circle at 8% 12%,rgba(230,198,231,.22) 0 2px,transparent 3px),radial-gradient(circle at 91% 22%,rgba(247,243,255,.25) 0 2px,transparent 3px),linear-gradient(145deg,#28335f,#171b3d 78%);border:1px solid #aaa4df;border-radius:22px;box-shadow:inset 0 0 0 5px rgba(170,164,223,.08),0 10px 28px rgba(7,9,30,.3);}
+.galaxy-cave:before,.galaxy-cave:after{content:"✦　✧　✦";display:block;color:#c9c1ef;font-size:17px;letter-spacing:8px;padding:4px;}
+.galaxy-cave .space-label{display:inline-block;margin:7px 0 13px;padding:7px 18px;color:#171b3d;background:linear-gradient(90deg,#dcd5fa,#f0d8ef);border:1px solid #fff;border-radius:999px;font-size:10px;font-weight:800;letter-spacing:2px;text-transform:uppercase;}
+.galaxy-cave .cave-art{display:block;width:100%;max-width:740px;height:auto;margin:0 auto;padding:8px;background:#f7f3ff;border:1px solid #c9c1ef;border-radius:16px;box-shadow:0 0 25px rgba(170,164,223,.4);}
+.galaxy-cave h2{margin:19px 0 8px;color:#e6c6e7!important;font-family:'Quicksand',sans-serif;font-size:24px;font-weight:700;letter-spacing:2px;}
+.galaxy-cave p{color:#f0eafa!important;line-height:1.85;}
+.galaxy-cave .space-foot{margin-top:16px;padding-top:12px;border-top:1px dashed rgba(202,194,255,.55);color:#c9c1ef;font-size:12px;letter-spacing:2px;}
+.cave-description img,#cave-description img,.cave-desc img{max-width:100%;height:auto;border-radius:14px;}
+@media(max-width:600px){.galaxy-cave,.cave-description,#cave-description,.cave-desc{padding:13px;border-radius:15px;}.galaxy-cave h2{font-size:19px;}}
