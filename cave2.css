@@ -15,3 +15,20 @@ a,a:visited{color:#71866a!important;text-decoration:none!important;}a:hover{colo
 .kawaii-cave .garden-foot{margin-top:16px;padding-top:12px;border-top:1px dashed #c6d3bb;color:#8a9b7e;font-size:12px;letter-spacing:1.5px;}
 .cave-description img,#cave-description img,.cave-desc img{max-width:100%;height:auto;border-radius:16px;}
 @media(max-width:600px){.kawaii-cave,.cave-description,#cave-description,.cave-desc{padding:13px;border-radius:16px;}.kawaii-cave h2{font-size:19px;}}
+/* Expanded garden layout + illustrated home link */
+.kawaii-cave .garden-intro,.kawaii-cave .garden-quote{margin:14px auto;padding:13px 16px;max-width:650px;background:rgba(220,229,209,.38);border:1px dashed #c6d3bb;border-radius:15px;}
+.kawaii-cave .garden-intro p:first-child{color:#71866a!important;font-size:10px;font-weight:800;letter-spacing:1.7px;}
+.kawaii-cave .garden-frame{padding:7px;margin:12px auto;border:1px solid #d6dfcd;border-radius:20px;background:rgba(255,255,255,.55);}
+.kawaii-cave .garden-description{max-width:650px;margin:0 auto 17px;}
+.kawaii-cave .garden-details{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:18px auto;}
+.kawaii-cave .garden-detail{display:flex;flex:1 1 130px;flex-direction:column;gap:4px;padding:12px 8px;background:#f0f3e9;border:1px solid #d6dfcd;border-radius:14px;}
+.kawaii-cave .garden-detail span{font-size:20px;}
+.kawaii-cave .garden-detail strong{font-size:10px;letter-spacing:1.4px;color:#71866a;}
+.kawaii-cave .garden-detail small{font-size:12px;color:#596c53;}
+.kawaii-cave .tiny-note{line-height:1.7;}
+.kawaii-cave .garden-quote p{margin:0 0 5px;color:#65775e!important;font-family:'Quicksand',sans-serif;font-size:15px;font-style:italic;}
+.kawaii-cave .garden-quote span{font-size:10px;letter-spacing:1px;color:#a27e76;}
+.kawaii-cave .cave-home{display:flex;flex-direction:column;align-items:center;gap:5px;margin:20px auto 4px;}
+.kawaii-cave .cave-home img{display:block;width:170px;max-width:65%;height:auto;transition:transform .2s,filter .2s;}
+.kawaii-cave .cave-home a:hover img{transform:translateY(-3px);filter:drop-shadow(0 0 7px #b9c9ad);}
+.kawaii-cave .cave-home span{font-size:10px;letter-spacing:1.4px;color:#8a9b7e;text-transform:uppercase;}
