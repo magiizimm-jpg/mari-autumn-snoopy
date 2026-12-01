@@ -1,0 +1,180 @@
+/*
+  MARI'S AUTUMN SNOOPY DEN — expanded edition
+  Cozy autumn scrapbook • vintage stationery • warm paper • Snoopy details
+*/
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Patrick+Hand&family=Playfair+Display:wght@500;600;700&display=swap');
+
+:root {
+  --autumn-cream:#f7eedf; --autumn-paper:#f0dfc5; --autumn-paper-light:#fff9ef;
+  --autumn-peach:#e8c39b; --autumn-orange:#ce8050; --autumn-rust:#a94e3d;
+  --autumn-brown:#79543e; --autumn-dark:#4f392d; --autumn-muted:#a9876d;
+  --autumn-line:#d7ad83; --autumn-shadow:rgba(91,57,35,.15);
+  --autumn-leaf-cursor:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='36' height='36' viewBox='0 0 36 36'%3E%3Ctext y='27' font-size='27'%3E🍂%3C/text%3E%3C/svg%3E") 5 3, auto;
+}
+
+* { cursor: var(--autumn-leaf-cursor); }
+html { scroll-behavior:smooth; }
+body {
+  background-color:var(--autumn-cream)!important;
+  background-image:
+    radial-gradient(ellipse at 8% 12%,rgba(206,128,80,.15),transparent 27%),
+    radial-gradient(ellipse at 91% 76%,rgba(169,78,61,.10),transparent 30%),
+    radial-gradient(circle at 70% 8%,rgba(255,255,255,.55) 0 1px,transparent 2px),
+    repeating-linear-gradient(0deg,rgba(121,84,62,.025) 0,rgba(121,84,62,.025) 1px,transparent 1px,transparent 5px)!important;
+  background-attachment:fixed!important; color:var(--autumn-brown)!important;
+  font-family:'Nunito',sans-serif!important; line-height:1.6;
+}
+a,a:visited { color:var(--autumn-rust)!important; text-decoration:none!important; transition:all .22s ease; }
+a:hover { color:var(--autumn-orange)!important; text-decoration:none!important; }
+
+/* Navigation and game header */
+.topbar,#header,.navbar,#navbar {
+  background:linear-gradient(110deg,#8f4938,#b86548 55%,#a65340)!important;
+  color:var(--autumn-cream)!important; border:0!important;
+  box-shadow:0 4px 14px var(--autumn-shadow)!important;
+}
+.topbar a,.navbar a,#navbar a,#header a { color:#fff5e8!important; }
+.topbar a:hover,.navbar a:hover,#navbar a:hover,#header a:hover { color:#ffe0ad!important; }
+
+/* Soft paper panels */
+.panel,.well,.card,.container .panel {
+  background:rgba(255,249,239,.96)!important; color:var(--autumn-brown)!important;
+  border:1px solid var(--autumn-line)!important; border-radius:14px!important;
+  box-shadow:0 5px 16px var(--autumn-shadow)!important; overflow:hidden;
+}
+.panel-heading,.panel-title,.h3 {
+  background:linear-gradient(90deg,#f0dfc5,#f8ead7)!important;
+  color:var(--autumn-rust)!important; border:0!important;
+  border-bottom:1px dashed var(--autumn-line)!important;
+  font-family:'Patrick Hand',cursive!important; letter-spacing:.6px;
+}
+.panel-body { background:transparent!important; }
+table,.table { color:var(--autumn-brown)!important; background:rgba(255,249,239,.72)!important; border-color:var(--autumn-line)!important; }
+td,th { border-color:rgba(169,78,61,.18)!important; }
+th { background:var(--autumn-paper)!important; color:var(--autumn-rust)!important; }
+tr:nth-child(even) td { background:rgba(240,223,197,.28)!important; }
+
+/* Inputs */
+input,select,textarea,.form-control {
+  background:var(--autumn-paper-light)!important; color:var(--autumn-dark)!important;
+  border:1px solid var(--autumn-line)!important; border-radius:8px!important;
+  box-shadow:inset 0 1px 2px rgba(91,57,35,.05)!important;
+}
+input:focus,select:focus,textarea:focus,.form-control:focus {
+  border-color:var(--autumn-orange)!important; outline:2px solid rgba(206,128,80,.18)!important;
+}
+
+/* Lioden buttons use your decorative separator artwork */
+.btn,button,input[type="submit"],input[type="button"] {
+  min-height:34px; padding:7px 17px!important;
+  background-color:#f5e5d1!important;
+  background-image:url('https://i.postimg.cc/W3xtfTjr/𝖲𝖾𝗉𝖺𝗋𝖺𝖽𝗈𝗋-𝟤-𝟤.png')!important;
+  background-repeat:no-repeat!important; background-position:center!important;
+  background-size:100% 100%!important;
+  color:#704533!important; text-shadow:0 1px 0 rgba(255,255,255,.75);
+  border:1px solid #c99a70!important; border-radius:7px!important;
+  box-shadow:0 3px 0 rgba(79,57,45,.13)!important;
+  transition:transform .2s ease,filter .2s ease,box-shadow .2s ease!important;
+}
+.btn:hover,button:hover,input[type="submit"]:hover,input[type="button"]:hover {
+  filter:saturate(1.15) brightness(1.04); transform:translateY(-2px);
+  box-shadow:0 5px 10px var(--autumn-shadow)!important;
+  color:#593829!important;
+}
+
+/* Main den — layered stationery frame */
+.snoopy-den {
+  position:relative; isolation:isolate; max-width:930px; margin:22px auto; padding:17px;
+  color:var(--autumn-brown);
+  background:
+    linear-gradient(rgba(255,249,239,.94),rgba(255,249,239,.94)),
+    repeating-linear-gradient(45deg,#f2e1ca 0,#f2e1ca 2px,#fff8ec 2px,#fff8ec 5px);
+  border:1px solid #c99b70; border-radius:20px;
+  box-shadow:0 12px 32px rgba(91,57,35,.17),inset 0 0 0 5px rgba(215,173,131,.18);
+}
+.snoopy-den:before {
+  content:""; position:absolute; z-index:-1; inset:7px;
+  border:1px dashed rgba(169,78,61,.38); border-radius:14px; pointer-events:none;
+}
+.snoopy-hero {
+  position:relative; overflow:hidden; padding:6px;
+  background:#fff9ef; border:1px solid #d7ad83; border-radius:15px;
+  box-shadow:0 5px 15px var(--autumn-shadow);
+}
+.snoopy-hero:after {
+  content:"✦  AUTUMN DAYS  ✦"; position:absolute; right:14px; bottom:13px;
+  padding:5px 12px; color:#fff7e9; background:rgba(93,55,39,.72);
+  border:1px solid rgba(255,249,239,.65); border-radius:20px;
+  font:12px 'Patrick Hand',cursive; letter-spacing:2px;
+}
+.snoopy-hero img { display:block;width:100%;height:auto;border:0;border-radius:9px; }
+
+/* Welcome note with scrapbook tape effect */
+.snoopy-welcome {
+  position:relative; display:flex; align-items:center; gap:22px;
+  margin:27px 5px 18px; padding:27px 25px 22px;
+  background:linear-gradient(135deg,#fffaf0,#f1dfc7);
+  border:1px solid #d8b48e; border-radius:5px 14px 5px 14px;
+  box-shadow:3px 5px 13px rgba(91,57,35,.10);
+}
+.snoopy-welcome:before {
+  content:""; position:absolute; width:94px; height:23px; top:-11px; left:calc(50% - 47px);
+  background:rgba(219,174,126,.52); transform:rotate(-2deg);
+}
+.snoopy-welcome:after { content:"✿";position:absolute;right:13px;top:8px;color:#ce8050;font-size:18px; }
+.snoopy-welcome-copy { flex:1;min-width:0;text-align:center; }
+.snoopy-welcome h2 {
+  margin:0 0 9px;color:var(--autumn-rust);
+  font:30px/1.15 'Playfair Display',serif;letter-spacing:.3px;
+}
+.snoopy-welcome p { margin:0;color:var(--autumn-brown);font-size:14px;line-height:1.9; }
+.snoopy-mascot { flex:0 0 155px;max-width:155px;text-align:center; }
+.snoopy-mascot img { display:block;width:100%;max-width:155px;height:auto;margin:0 auto;border-radius:0!important;filter:drop-shadow(0 5px 4px rgba(79,57,45,.15)); }
+
+/* Decorative dividers, headings and section cards */
+.snoopy-divider {
+  display:flex;align-items:center;gap:13px;margin:21px 12px;
+  color:var(--autumn-orange);font:20px 'Patrick Hand',cursive;text-align:center;
+}
+.snoopy-divider:before,.snoopy-divider:after { content:"";flex:1;border-top:1px dashed var(--autumn-line); }
+.snoopy-divider span { white-space:nowrap; }
+.snoopy-section {
+  position:relative;margin:20px 5px;padding:20px 22px;
+  background:rgba(255,249,239,.88);border:1px solid var(--autumn-line);
+  border-radius:12px 4px 12px 4px;box-shadow:0 4px 12px rgba(91,57,35,.07);
+}
+.snoopy-section h3 {
+  margin:0 0 12px;padding:0 0 9px;color:var(--autumn-rust);
+  border-bottom:1px dashed var(--autumn-line);
+  font:25px 'Patrick Hand',cursive;
+}
+.snoopy-nav { display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:20px 4px; }
+.snoopy-nav a {
+  display:inline-block;padding:8px 17px;background:#f3e4d0;
+  border:1px solid #d5ad83;border-radius:20px;color:#99513e!important;
+  font:17px 'Patrick Hand',cursive;box-shadow:0 3px 6px rgba(91,57,35,.08);
+}
+.snoopy-nav a:hover { background:#a94e3d;color:#fff8ec!important;transform:translateY(-2px); }
+.snoopy-stamp {
+  display:inline-block;padding:5px 11px;color:#9b5b43;
+  border:1px dashed #c58e69;border-radius:4px;
+  font:12px 'Patrick Hand',cursive;letter-spacing:1.5px;text-transform:uppercase;
+}
+.snoopy-footer {
+  margin:22px 5px 4px;padding:13px;text-align:center;
+  color:#a16a4e;border-top:1px dashed var(--autumn-line);
+  font:17px 'Patrick Hand',cursive;letter-spacing:1px;
+}
+
+/* Images and responsive details */
+img { max-width:100%; }
+@media(max-width:600px) {
+  body { background-attachment:scroll!important; }
+  .snoopy-den { margin:8px auto;padding:10px;border-radius:13px; }
+  .snoopy-welcome { flex-direction:column-reverse;gap:9px;padding:22px 14px 16px; }
+  .snoopy-mascot,.snoopy-mascot img { width:118px;max-width:118px;flex-basis:auto; }
+  .snoopy-welcome h2 { font-size:25px; }
+  .snoopy-welcome p { font-size:13px; }
+  .snoopy-section { padding:15px; }
+  .snoopy-hero:after { right:9px;bottom:9px;font-size:10px; }
+}
