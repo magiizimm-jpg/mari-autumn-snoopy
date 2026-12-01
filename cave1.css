@@ -14,3 +14,19 @@ a,a:visited{color:#e6c6e7!important;text-decoration:none!important;}a:hover{colo
 .galaxy-cave .space-foot{margin-top:16px;padding-top:12px;border-top:1px dashed rgba(202,194,255,.55);color:#c9c1ef;font-size:12px;letter-spacing:2px;}
 .cave-description img,#cave-description img,.cave-desc img{max-width:100%;height:auto;border-radius:14px;}
 @media(max-width:600px){.galaxy-cave,.cave-description,#cave-description,.cave-desc{padding:13px;border-radius:15px;}.galaxy-cave h2{font-size:19px;}}
+/* Expanded cave layout + illustrated home link */
+.galaxy-cave .space-intro,.galaxy-cave .space-message{margin:14px auto;padding:13px 16px;max-width:650px;background:rgba(12,17,48,.42);border:1px dashed rgba(202,194,255,.55);border-radius:15px;}
+.galaxy-cave .space-intro p:first-child{color:#e6c6e7!important;font-size:10px;font-weight:800;letter-spacing:2px;}
+.galaxy-cave .space-frame{padding:7px;margin:12px auto;border:1px solid rgba(202,194,255,.55);border-radius:19px;background:rgba(255,255,255,.04);}
+.galaxy-cave .space-description{max-width:650px;margin:0 auto 17px;}
+.galaxy-cave .space-facts{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin:18px auto;}
+.galaxy-cave .space-fact{display:flex;flex:1 1 130px;flex-direction:column;gap:4px;padding:12px 8px;background:rgba(230,198,231,.09);border:1px solid rgba(202,194,255,.35);border-radius:13px;}
+.galaxy-cave .space-fact span{font-size:20px;color:#e6c6e7;}
+.galaxy-cave .space-fact strong{font-size:10px;letter-spacing:1.5px;color:#c9c1ef;}
+.galaxy-cave .space-fact small{font-size:12px;color:#f0eafa;}
+.galaxy-cave .space-message p{margin:0 0 5px;color:#f7f3ff!important;font-family:'Quicksand',sans-serif;font-size:15px;font-style:italic;}
+.galaxy-cave .space-message span{font-size:10px;letter-spacing:1.5px;color:#c9c1ef;}
+.galaxy-cave .cave-home{display:flex;flex-direction:column;align-items:center;gap:5px;margin:20px auto 4px;}
+.galaxy-cave .cave-home img{display:block;width:170px;max-width:65%;height:auto;transition:transform .2s,filter .2s;}
+.galaxy-cave .cave-home a:hover img{transform:translateY(-3px);filter:drop-shadow(0 0 8px #c9c1ef);}
+.galaxy-cave .cave-home span{font-size:10px;letter-spacing:1.5px;color:#c9c1ef;text-transform:uppercase;}
